@@ -52,9 +52,9 @@ A visual application builder that connects responsive design with a documented R
 
 **What works:** visual editing, reusable components/tokens, desktop/tablet/phone preview, inspected TSX changes, authenticated collaboration, offline recovery, version history and independent React project export.
 
-**Evidence and limits:** the dated verification ledger distinguishes local automated/browser runs from historical clean independent-export checks. These are technical checks, not business or adoption metrics. Studio needs a Node/WebSocket service and persistent SQLite; live AI inference remains unverified and the backend is not externally hosted at the documented checkpoint.
+**Evidence and limits:** the full core application is live on Cloudflare Workers Free with persistent SQLite Durable Objects, native WebSockets and independent exports. Public acceptance passed 23 actual browser cases, eight HTTP/WSS runtime groups and a clean build/browser run of the downloaded application. Free Workers AI proposes bounded changes for explicit review; quotas apply. These are controlled technical checks, not business/adoption metrics or a general model-quality benchmark. The source records exact CI and model acceptance limits.
 
-[Case study](https://github.com/Debotaro/debotaro-studio/blob/main/docs/CASE_STUDY.md) · [Source and local setup](https://github.com/Debotaro/debotaro-studio) · [Verification](https://github.com/Debotaro/debotaro-studio/blob/main/docs/VERIFICATION.md)
+[Open live Studio](https://debotaro-studio.debotaro-studio.workers.dev) · [Case study](https://github.com/Debotaro/debotaro-studio/blob/main/docs/CASE_STUDY.md) · [Source and local setup](https://github.com/Debotaro/debotaro-studio) · [Verification](https://github.com/Debotaro/debotaro-studio/blob/main/docs/VERIFICATION.md)
 
 [![RELAY OS design review interface](https://raw.githubusercontent.com/Debotaro/Debotaro.github.io/main/previews/relay-review.png)](https://debotaro.github.io/relay-os/)
 
