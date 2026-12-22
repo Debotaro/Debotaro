@@ -6,7 +6,7 @@
 
 <h1 align="center">Deboraj Sarkar · Debotaro</h1>
 
-<p align="center"><strong>AI Software &amp; Automation Developer<br />Python APIs, Retrieval &amp; Reliable Workflows | Computer Science Student</strong></p>
+<p align="center"><strong>Web Designer &amp; Software Developer<br />AI-Assisted Development · Python APIs · Workflow Automation</strong></p>
 
 <p align="center">
   <a href="https://debotaro.github.io/">Portfolio</a> ·
@@ -16,9 +16,11 @@
   <a href="mailto:mail.deborajsarkar@gmail.com">Email</a>
 </p>
 
-**Seeking junior and associate software, applied AI and automation opportunities.** Based in Kokrajhar, Assam, India; open to remote opportunities.
+**Seeking junior and associate software, applied AI and automation opportunities.** Based in Bongaigaon, Assam, India, and open to remote work.
 
-I'm building personal software projects around source evidence, recoverable workflows and clear interfaces. My paid graphic design background informs how I make a system's state and next action understandable. I'm studying for a bachelor's degree in Computer Science at the University of the People (June 2025–present). Previously, I worked as a Graphic Designer at Wecanstore.com (June 2022–July 2023), creating banners, social graphics and marketing materials.
+I design websites and build software with AI assistance. For [Bongaigaon Times](https://debotaro.github.io/work/bongaigaon-times.html), I made it easier for readers to see which saved stories they could read offline. For [Nova World](https://debotaro.github.io/work/nova-world.html), I built a guide that helps business owners choose a service based on their goals.
+
+I'm studying for a bachelor's degree in Computer Science at the University of the People (June 2025–present). Previously, I worked as a Graphic Designer at Wecanstore.com (June 2022–July 2023), creating banners, social graphics and marketing materials.
 
 Personal projects developed with **Codex assistance**. The repositories and case studies document implementation, executable checks and limits. Project selection and implementation for EvidenceDesk and FlowLedger were delegated to Codex under my portfolio mission; their capabilities are evidence about the software, not independently assessed individual proficiency or prior AI engineering employment. For the earlier interface collection, my owner-reported contribution covers visual direction, review and iteration.
 
@@ -74,7 +76,7 @@ These are personal concepts using sample records and browser-local state. NOVA a
 
 **Offline learning tools:** [Debotaro CHSL](https://debotaro.github.io/ssc-chsl/) · [Debotaro Rail](https://debotaro.github.io/rrb-ntpc/) · [Debotaro Assam](https://debotaro.github.io/adre-hs/)
 
-[Explore all ten demos and the portfolio case study](https://debotaro.github.io/) · [Read implementation notes](https://github.com/Debotaro/Debotaro.github.io/blob/main/CASE_STUDIES.md) · [Review validation and scope](https://github.com/Debotaro/Debotaro.github.io/blob/main/VALIDATION.md)
+[Explore all 12 portfolio projects](https://debotaro.github.io/work.html) · [Project archive](https://debotaro.github.io/archive.html) · [Read implementation notes](https://github.com/Debotaro/Debotaro.github.io/blob/main/CASE_STUDIES.md) · [Review validation and scope](https://github.com/Debotaro/Debotaro.github.io/blob/main/VALIDATION.md)
 
 ## Technologies used in projects
 
